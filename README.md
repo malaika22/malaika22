@@ -4,7 +4,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-C67139?style=for-the-badge&logo=vercel&logoColor=white)](https://www.malaikaafridi.com)
 [![X/Twitter](https://img.shields.io/badge/X%2FTwitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/malaikaafridi9)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malaika-afridi-4799541b4/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malaikaafridi/)
 [![Upwork](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01898d80fa9b1a5eb8)
 [![Profile views](https://komarev.com/ghpvc/?username=malaika22&color=C67139&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/malaika22)
 
